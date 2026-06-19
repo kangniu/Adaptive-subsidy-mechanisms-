@@ -1,0 +1,244 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{koh2019industry4}
+L.~Koh, G.~Orzes, F.~Jia, The fourth industrial revolution ({Industry 4.0}):
+  Technologies' disruption on operations and supply chain management,
+  International Journal of Operations \& Production Management 39~(6/7/8)
+  (2019) 817--828.
+\newblock \href {https://doi.org/10.1108/IJOPM-08-2019-788}
+  {\path{doi:10.1108/IJOPM-08-2019-788}}.
+
+\bibitem{wang2016bigdata}
+G.~Wang, A.~Gunasekaran, E.~W.~T. Ngai, T.~Papadopoulos, Big data analytics in
+  logistics and supply chain management: Certain investigations for research
+  and applications, International Journal of Production Economics 176 (2016)
+  98--110.
+\newblock \href {https://doi.org/10.1016/j.ijpe.2016.03.014}
+  {\path{doi:10.1016/j.ijpe.2016.03.014}}.
+
+\bibitem{ben2019iot}
+M.~Ben-Daya, E.~Hassini, Z.~Bahroun, {Internet of Things} and supply chain
+  management: A literature review, International Journal of Production Research
+  57~(15--16) (2019) 4719--4742.
+\newblock \href {https://doi.org/10.1080/00207543.2017.1402140}
+  {\path{doi:10.1080/00207543.2017.1402140}}.
+
+\bibitem{yang2021digital}
+M.~Yang, M.~Fu, Z.~Zhang, The adoption of digital technologies in supply
+  chains: Drivers, process and impact, Technological Forecasting and Social
+  Change 169 (2021) 120795.
+\newblock \href {https://doi.org/10.1016/j.techfore.2021.120795}
+  {\path{doi:10.1016/j.techfore.2021.120795}}.
+
+\bibitem{Buyukozkan2018}
+G.~B{\"u}y{\"u}k{\"o}zkan, F.~G{\"o}{\c{c}}er, Digital supply chain: Literature
+  review and a proposed framework for future research, Computers in Industry 97
+  (2018) 157--177.
+\newblock \href {https://doi.org/10.1016/j.compind.2018.02.010}
+  {\path{doi:10.1016/j.compind.2018.02.010}}.
+
+\bibitem{choudhury2021digital}
+A.~Choudhury, A.~Behl, P.~A. Sheorey, A.~Pal, Digital supply chain to unlock
+  new agility: A {TISM} approach, Benchmarking: An International Journal 28~(6)
+  (2021) 2075--2109.
+\newblock \href {https://doi.org/10.1108/BIJ-08-2020-0461}
+  {\path{doi:10.1108/BIJ-08-2020-0461}}.
+
+\bibitem{zhao2023digitalization}
+N.~Zhao, J.~Hong, K.~H. Lau, Impact of supply chain digitalization on supply
+  chain resilience and performance: A multi-mediation model, International
+  Journal of Production Economics 259 (2023) 108817.
+\newblock \href {https://doi.org/10.1016/j.ijpe.2023.108817}
+  {\path{doi:10.1016/j.ijpe.2023.108817}}.
+
+\bibitem{enrique2022digital}
+D.~V. Enrique, L.~V. Lerman, P.~R. de~Sousa, G.~B. Benitez, F.~M. Bigares
+  Charrua~Santos, A.~G. Frank, Being digital and flexible to navigate the
+  storm: How digital transformation enhances supply chain flexibility in
+  turbulent environments, International Journal of Production Economics 250
+  (2022) 108668.
+\newblock \href {https://doi.org/10.1016/j.ijpe.2022.108668}
+  {\path{doi:10.1016/j.ijpe.2022.108668}}.
+
+\bibitem{plekhhanov2023digital}
+D.~Plekhanov, H.~Franke, T.~H. Netland, Digital transformation: A review and
+  research agenda, European Management Journal 41~(6) (2023) 821--844.
+\newblock \href {https://doi.org/10.1016/j.emj.2022.09.007}
+  {\path{doi:10.1016/j.emj.2022.09.007}}.
+
+\bibitem{bechtsis2022data}
+D.~Bechtsis, N.~Tsolakis, E.~Iakovou, D.~Vlachos, Data-driven secure, resilient
+  and sustainable supply chains: Gaps, opportunities, and a new generalised
+  data sharing and data monetisation framework, International Journal of
+  Production Research 60~(14) (2022) 4397--4417.
+\newblock \href {https://doi.org/10.1080/00207543.2021.1957506}
+  {\path{doi:10.1080/00207543.2021.1957506}}.
+
+\bibitem{belhadi2024ai}
+A.~Belhadi, V.~Mani, S.~S. Kamble, S.~A.~R. Khan, S.~Verma, {Artificial
+  Intelligence}-driven innovation for enhancing supply chain resilience and
+  performance under the effect of supply chain dynamism: An empirical
+  investigation, Annals of Operations Research 333~(2--3) (2024) 627--652.
+\newblock \href {https://doi.org/10.1007/s10479-021-03956-x}
+  {\path{doi:10.1007/s10479-021-03956-x}}.
+
+\bibitem{Bigliardi2022}
+B.~Bigliardi, S.~Filippelli, A.~Petroni, L.~Tagliente, The digitalization of
+  supply chain: A review, Procedia Computer Science 200 (2022) 1806--1815.
+\newblock \href {https://doi.org/10.1016/j.procs.2022.01.381}
+  {\path{doi:10.1016/j.procs.2022.01.381}}.
+
+\bibitem{choi2018bigdata}
+T.-M. Choi, S.~W. Wallace, Y.~Wang, Big data analytics in operations
+  management, Production and Operations Management 27~(10) (2018) 1868--1883.
+\newblock \href {https://doi.org/10.1111/poms.12838}
+  {\path{doi:10.1111/poms.12838}}.
+
+\bibitem{centobelli2022blockchain}
+P.~Centobelli, R.~Cerchione, P.~Del~Vecchio, E.~Oropallo, G.~Secundo,
+  Blockchain technology for bridging trust, traceability and transparency in
+  circular supply chains, Information \& Management 59~(7) (2022) 103508.
+\newblock \href {https://doi.org/10.1016/j.im.2021.103508}
+  {\path{doi:10.1016/j.im.2021.103508}}.
+
+\bibitem{Ivanov2021}
+D.~Ivanov, Digital supply chain management and technology to enhance resilience
+  by building and using end-to-end visibility during the {COVID-19} pandemic,
+  IEEE Transactions on Engineering Management 71 (2024) 10485--10495.
+\newblock \href {https://doi.org/10.1109/TEM.2021.3095193}
+  {\path{doi:10.1109/TEM.2021.3095193}}.
+
+\bibitem{Guo2023DigitalSC}
+C.~Guo, Y.~Ke, J.~Zhang, Digital transformation along the supply chain,
+  Pacific-Basin Finance Journal 80 (2023) 102088.
+\newblock \href {https://doi.org/10.1016/j.pacfin.2023.102088}
+  {\path{doi:10.1016/j.pacfin.2023.102088}}.
+
+\bibitem{Hallikas2021}
+J.~Hallikas, M.~Immonen, S.~Brax, Digitalizing procurement: The impact of data
+  analytics on supply chain performance, Supply Chain Management: An
+  International Journal 26~(5) (2021) 629--646.
+\newblock \href {https://doi.org/10.1108/SCM-05-2020-0201}
+  {\path{doi:10.1108/SCM-05-2020-0201}}.
+
+\bibitem{raj2023industry4}
+A.~Raj, A.~Jeyaraj, Antecedents and consequents of {Industry 4.0} adoption
+  using technology, organization and environment ({TOE}) framework: A
+  meta-analysis, Annals of Operations Research 322~(1) (2023) 101--124.
+\newblock \href {https://doi.org/10.1007/s10479-022-04942-7}
+  {\path{doi:10.1007/s10479-022-04942-7}}.
+
+\bibitem{maheshwari2021bigdata}
+S.~Maheshwari, P.~Gautam, C.~K. Jaggi, Role of big data analytics in supply
+  chain management: Current trends and future perspectives, International
+  Journal of Production Research 59~(6) (2021) 1875--1900.
+\newblock \href {https://doi.org/10.1080/00207543.2020.1793011}
+  {\path{doi:10.1080/00207543.2020.1793011}}.
+
+\bibitem{dubey2020blockchain}
+R.~Dubey, A.~Gunasekaran, D.~J. Bryde, Y.~K. Dwivedi, T.~Papadopoulos,
+  Blockchain technology for enhancing swift-trust, collaboration and resilience
+  within a humanitarian supply chain setting, International Journal of
+  Production Research 58~(11) (2020) 3381--3398.
+\newblock \href {https://doi.org/10.1080/00207543.2020.1722860}
+  {\path{doi:10.1080/00207543.2020.1722860}}.
+
+\bibitem{chod2020}
+J.~Chod, N.~Trichakis, G.~Tsoukalas, H.~Aspegren, M.~Weber, On the financing
+  benefits of supply chain transparency and blockchain adoption, Management
+  Science 66~(10) (2020) 4378--4396.
+\newblock \href {https://doi.org/10.1287/mnsc.2019.3434}
+  {\path{doi:10.1287/mnsc.2019.3434}}.
+
+\bibitem{lohmer2020blockchain}
+J.~Lohmer, N.~Bugert, R.~Lasch, Analysis of resilience strategies and ripple
+  effect in blockchain-coordinated supply chains: An agent-based simulation
+  study, International Journal of Production Economics 228 (2020) 107882.
+\newblock \href {https://doi.org/10.1016/j.ijpe.2020.107882}
+  {\path{doi:10.1016/j.ijpe.2020.107882}}.
+
+\bibitem{chen2018evolutionary}
+W.~Chen, Z.-H. Hu, Using evolutionary game theory to study governments and
+  manufacturers' behavioral strategies under various carbon taxes and
+  subsidies, Journal of Cleaner Production 201 (2018) 123--141.
+\newblock \href {https://doi.org/10.1016/j.jclepro.2018.08.007}
+  {\path{doi:10.1016/j.jclepro.2018.08.007}}.
+
+\bibitem{Gupta2023}
+S.~Gupta, S.~Modgil, T.-M. Choi, A.~Kumar, J.~Antony, Influences of artificial
+  intelligence and blockchain technology on financial resilience of supply
+  chains, International Journal of Production Economics 261 (2023) 108868.
+\newblock \href {https://doi.org/10.1016/j.ijpe.2023.108868}
+  {\path{doi:10.1016/j.ijpe.2023.108868}}.
+
+\bibitem{huo2025lowcarbon}
+H.~Huo, Y.~Lu, Y.~Wang, Evolutionary game analysis of low-carbon transformation
+  and technological innovation in the cold chain under dual government
+  intervention, Environment, Development and Sustainability 27~(6) (2025)
+  12893--12920.
+\newblock \href {https://doi.org/10.1007/s10668-023-04457-6}
+  {\path{doi:10.1007/s10668-023-04457-6}}.
+
+\bibitem{liu2024lowcarbon}
+P.~Liu, X.~Li, J.~Li, Low carbon technology diffusion of competitive firms
+  under cap-and-trade mechanism: Evolutionary game analysis based on complex
+  network, Systems Engineering -- Theory \& Practice 44~(2) (2024) 684--699.
+\newblock \href {https://doi.org/10.12011/SETP2022-3202}
+  {\path{doi:10.12011/SETP2022-3202}}.
+
+\bibitem{yang2024blockchain}
+T.~Yang, C.~Ma, X.~Mi, The transformative potential of blockchain technology in
+  developing green supply chain: An evolutionary perspective on complex
+  networks, Computers \& Industrial Engineering 197 (2024) 110548.
+\newblock \href {https://doi.org/10.1016/j.cie.2024.110548}
+  {\path{doi:10.1016/j.cie.2024.110548}}.
+
+\bibitem{zheng2024recycling}
+J.~Zheng, R.~Tan, M.~Yu, Z.~Tang, J.~Zhang, Optimal decisions of construction
+  and demolition waste recycling based on reference green effect under
+  different subsidy models, Computers \& Industrial Engineering 196 (2024)
+  110479.
+\newblock \href {https://doi.org/10.1016/j.cie.2024.110479}
+  {\path{doi:10.1016/j.cie.2024.110479}}.
+
+\bibitem{choi2020blockchain_platform}
+T.-M. Choi, L.~Feng, R.~Li, Information disclosure structure in supply chains
+  with rental service platforms in the blockchain technology era, International
+  Journal of Production Economics 221 (2020) 107473.
+\newblock \href {https://doi.org/10.1016/j.ijpe.2019.08.008}
+  {\path{doi:10.1016/j.ijpe.2019.08.008}}.
+
+\bibitem{AlMulhim2021}
+A.~F. AlMulhim, Smart supply chain and firm performance: The role of digital
+  technologies, Business Process Management Journal 27~(5) (2021) 1353--1372.
+\newblock \href {https://doi.org/10.1108/BPMJ-12-2020-0573}
+  {\path{doi:10.1108/BPMJ-12-2020-0573}}.
+
+\bibitem{pattanayak2023blockchain}
+S.~Pattanayak, R.~M. Arputham, M.~Goswami, N.~P. Rana, Blockchain technology
+  and its relationship with supply chain resilience: A dynamic capability
+  perspective, IEEE Transactions on Engineering Management 71 (2024)
+  10398--10412.
+\newblock \href {https://doi.org/10.1109/TEM.2023.3235771}
+  {\path{doi:10.1109/TEM.2023.3235771}}.
+
+\bibitem{wang2021blockchain_design}
+Y.~Wang, C.~H. Chen, A.~Zghari-Sales, Designing a blockchain enabled supply
+  chain, International Journal of Production Research 59~(5) (2021) 1450--1475.
+\newblock \href {https://doi.org/10.1080/00207543.2020.1824086}
+  {\path{doi:10.1080/00207543.2020.1824086}}.
+
+\bibitem{mof2021nev_subsidy}
+{Ministry of Finance of the People's Republic of China and Ministry of Industry
+  and Information Technology and Ministry of Science and Technology and
+  National Development and Reform Commission}, Notice on the fiscal subsidy
+  policy for the promotion and application of new energy vehicles in 2022,
+  \url{https://www.gov.cn/zhengce/zhengceku/2021-12/31/content_5665857.htm},
+  cai Jian [2021] No. 466 (2021).
+
+\end{thebibliography}
